@@ -1,8 +1,5 @@
-Here is your half of the actual `EscapeRoom.java` starter code—handling **basic 1-space movement** (`right`/`r`, `left`/`l`, `up`/`u`, `down`/`d`), **`help`/`?`**, and **trap checking/springing** on landing (`isTrap` / `springTrap`), while keeping the exact starter `main` structure and leaving the remaining commands for your partner[cite: 2, 3].
 
-In `GameGUI.java`, `movePlayer(incrx, incry)` returns a penalty score (`-5` for off-grid or wall, `0` otherwise), and `isTrap(newx, newy)` / `springTrap(newx, newy)` take the move offset (`px`, `py`) and return a score delta (`+5` or `-5`)[cite: 3].
 
-```java
 import java.util.Scanner;
 
 /**
